@@ -75,7 +75,7 @@ cvzone
 
 ### Run detection on a video
 
-1. Put your video in the project folder and set `VIDEO_PATH` in `pothole_detection.py`.
+1. Put a road video in the project folder and set `VIDEO_PATH` in `pothole_detection.py` (the sample video is not included in this repo). To use a webcam instead, set `VIDEO_PATH = 0`.
 2. Set `MODEL` at the top of the script to `"s"` (YOLO26s) or `"n"` (YOLO26n).
 3. Run:
 

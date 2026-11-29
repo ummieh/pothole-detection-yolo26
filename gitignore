@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Dataset (download it from Roboflow instead)
+pothole-1/
+
+# Training and validation output
+runs/
+
+# Videos (use a short GIF in assets/ instead)
+*.mp4
+*.avi
+*.mov

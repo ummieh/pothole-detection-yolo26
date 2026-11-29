@@ -2,8 +2,6 @@
 
 Real-time pothole detection on road video, comparing two YOLO26 models (small and nano) trained on the same dataset.
 
-![Demo](assets/demo.gif)
-
 ## Overview
 
 This project trains and evaluates two object detection models, **YOLO26s** and **YOLO26n**, to detect potholes in road images and video. The goal was to find out whether the much smaller nano model can match the small model, since a lighter model is easier to deploy on low-power devices.
@@ -36,6 +34,12 @@ Both models were evaluated on the held-out test split, on a Tesla T4 GPU in Goog
 
 **Conclusion:** YOLO26n matched YOLO26s on every accuracy metric while using about a quarter of the parameters and compute. On a GPU the two had the same inference time, but on a laptop CPU YOLO26n was roughly 2.7x faster (62 ms vs 170 ms per image), so it is the better fit for low-power deployment.
 
+### Confusion matrix
+
+![Confusion matrix](assets/confusion_matrix.png)
+
+Confusion matrix on the test split.
+
 ### Limitations
 
 - The test set is small (47 images), so the differences between the two models are within noise. The fair reading is that they perform about the same, not that one is better.
@@ -55,7 +59,7 @@ pothole-detection/
 │   ├── yolo26s_best.pt
 │   └── yolo26n_best.pt
 └── assets/
-    └── demo.gif
+    └── confusion_matrix.png
 ```
 
 ## Installation
